@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>学习资料库 | 讲义与笔记</title>
+  <meta name="description" content="个人学习资料库：2 份讲义与笔记，涵盖抽象代数、实变函数，支持搜索与在线预览。">
+  <meta name="theme-color" content="#f4efe5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111315" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="学习资料库">
+  <meta property="og:title" content="学习资料库 · 讲义与笔记">
+  <meta property="og:description" content="个人学习资料库：2 份讲义与笔记，涵盖抽象代数、实变函数，支持搜索与在线预览。">
+  <meta property="og:image" content="assets/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="assets/og-cover.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/theme-init.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#collection">跳到资料列表</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="学习资料库，回到顶部">
+        <span class="brand-mark" aria-hidden="true">学</span>
+        <span>学习资料库</span>
+      </a>
+      <nav class="top-nav" aria-label="页面导航">
+        <a href="#subjects">科目</a>
+        <a href="#collection">全部资料</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换到深色模式" title="切换到深色模式">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">个人学习资料 · 持续更新</p>
+          <h1 id="hero-title">把散落各处的笔记，<br><em>收进一个地方。</em></h1>
+          <p class="lede">这里整理了我的课程讲义、复习笔记与期末复习资料。按科目浏览，或直接搜索关键词；点击即可在线预览或打开 PDF。</p>
+
+          <div class="search-box" role="search">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="m20 20-3.7-3.7"></path>
+            </svg>
+            <label class="sr-only" for="searchInput">搜索资料</label>
+            <input class="search-input" id="searchInput" type="search" placeholder="搜索讲义、章节或关键词…"
+                   autocomplete="off" spellcheck="false" enterkeyhint="search" aria-keyshortcuts="/">
+            <button class="search-clear" id="searchClear" type="button" aria-label="清空搜索" hidden>×</button>
+            <kbd class="search-kbd" aria-hidden="true">/</kbd>
+          </div>
+          <p class="search-hint">支持按标题、科目与关键词搜索</p>
+
+          <ul class="hero-stats" aria-label="资料统计">
+            <li><strong>2</strong><span>份资料</span></li>
+            <li><strong>2</strong><span>个科目</span></li>
+            <li><strong>2.8 MB</strong><span>资料体积</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-stack">
+        <figure class="hero-cover hero-cover-a">
+          <img src="thumbs/abstract-algebra-final-review.jpg" alt="" width="560" height="792" decoding="async">
+          <figcaption>抽象代数</figcaption>
+        </figure>
+        <figure class="hero-cover hero-cover-b">
+          <img src="thumbs/real-analysis-final-review.jpg" alt="" width="560" height="792" decoding="async">
+          <figcaption>实变函数</figcaption>
+        </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-subjects" id="subjects" aria-labelledby="subjects-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">科目</p>
+            <h2 class="section-title" id="subjects-title">按科目找资料</h2>
+          </div>
+          <p class="section-note">2 个科目，点击任意科目即可筛选资料。</p>
+        </div>
+        <div class="subject-grid">
+        <a class="subject-card" data-subject="abstract-algebra"
+           data-filter-link="abstract-algebra"
+           href="?subject=abstract-algebra#collection">
+          <span class="subject-icon" aria-hidden="true">群</span>
+          <span class="subject-name">抽象代数</span>
+          <span class="subject-desc">期末复习讲义与真题</span>
+          <span class="subject-count">1 份资料 <span class="subject-arrow" aria-hidden="true">→</span></span>
+        </a>
+        <a class="subject-card" data-subject="real-analysis"
+           data-filter-link="real-analysis"
+           href="?subject=real-analysis#collection">
+          <span class="subject-icon" aria-hidden="true">μ</span>
+          <span class="subject-name">实变函数</span>
+          <span class="subject-desc">期末复习讲义与真题</span>
+          <span class="subject-count">1 份资料 <span class="subject-arrow" aria-hidden="true">→</span></span>
+        </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-collection" id="collection" aria-labelledby="collection-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">资料库</p>
+            <h2 class="section-title" id="collection-title">全部资料</h2>
+          </div>
+          <p class="result-count" id="resultCount" aria-live="polite">共 2 份资料</p>
+        </div>
+        <p class="collection-note">点击封面或「打开 PDF」在新标签页查看；「预览」可在当前页快速翻阅。</p>
+        <div class="filter-row" role="group" aria-label="按科目筛选">
+            <button class="filter-chip is-active" type="button" data-filter="all" data-label="全部" aria-pressed="true">全部<span>2</span></button>
+            <button class="filter-chip" type="button" data-filter="abstract-algebra" data-label="抽象代数" aria-pressed="false">抽象代数<span>1</span></button>
+            <button class="filter-chip" type="button" data-filter="real-analysis" data-label="实变函数" aria-pressed="false">实变函数<span>1</span></button>
+        </div>
+        <noscript>
+          <p class="collection-note">搜索与筛选需要启用 JavaScript；下面的资料链接仍可直接打开。</p>
+        </noscript>
+        <div class="doc-grid" id="docGrid">
+        <article class="doc-card" data-subject="abstract-algebra" data-search="抽象代数期末复习讲义 v2.0 期末复习 17 讲基本知识、6 组期末真题、24 个专题导读。 抽象代数 抽象代数期末复习讲义 v2.0.pdf pdf">
+          <a class="doc-cover" href="files/abstract-algebra-final-review.pdf" target="_blank" rel="noopener" aria-label="打开 PDF：抽象代数期末复习讲义 V2.0">
+            <img src="thumbs/abstract-algebra-final-review.jpg" alt="" decoding="async" width="560" height="792">
+            <span class="doc-format">PDF</span>
+          </a>
+          <div class="doc-body">
+            <div class="doc-eyebrow">
+              <span class="subject-badge">抽象代数</span>
+              <span class="doc-group">期末复习</span>
+            </div>
+            <h3 class="doc-title"><a href="files/abstract-algebra-final-review.pdf" target="_blank" rel="noopener">抽象代数期末复习讲义 V2.0</a></h3>
+            <p class="doc-desc">17 讲基本知识、6 组期末真题、24 个专题导读。</p>
+            <p class="doc-meta-line">130 页 · 1.4 MB · 2026-12</p>
+            <div class="doc-actions">
+              <button class="btn btn-ghost btn-preview js-preview" type="button" aria-haspopup="dialog"
+                      data-pdf="files/abstract-algebra-final-review.pdf"
+                      data-title="抽象代数期末复习讲义 V2.0"
+                      data-meta="130 页 · 1.4 MB · 2026-12-15">预览</button>
+              <a class="btn btn-open" href="files/abstract-algebra-final-review.pdf" target="_blank" rel="noopener">打开 PDF</a>
+            </div>
+          </div>
+        </article>
+        <article class="doc-card" data-subject="real-analysis" data-search="实变函数期末复习讲义 v1.0 期末复习 依据课堂板书、7 次作业与两套期末真题编写。 实变函数 实变函数期末复习讲义 v1.0.pdf pdf">
+          <a class="doc-cover" href="files/real-analysis-final-review.pdf" target="_blank" rel="noopener" aria-label="打开 PDF：实变函数期末复习讲义 V1.0">
+            <img src="thumbs/real-analysis-final-review.jpg" alt="" decoding="async" width="560" height="792">
+            <span class="doc-format">PDF</span>
+          </a>
+          <div class="doc-body">
+            <div class="doc-eyebrow">
+              <span class="subject-badge">实变函数</span>
+              <span class="doc-group">期末复习</span>
+            </div>
+            <h3 class="doc-title"><a href="files/real-analysis-final-review.pdf" target="_blank" rel="noopener">实变函数期末复习讲义 V1.0</a></h3>
+            <p class="doc-desc">依据课堂板书、7 次作业与两套期末真题编写。</p>
+            <p class="doc-meta-line">166 页 · 1.5 MB · 2026-12</p>
+            <div class="doc-actions">
+              <button class="btn btn-ghost btn-preview js-preview" type="button" aria-haspopup="dialog"
+                      data-pdf="files/real-analysis-final-review.pdf"
+                      data-title="实变函数期末复习讲义 V1.0"
+                      data-meta="166 页 · 1.5 MB · 2026-12-15">预览</button>
+              <a class="btn btn-open" href="files/real-analysis-final-review.pdf" target="_blank" rel="noopener">打开 PDF</a>
+            </div>
+          </div>
+        </article>
+        </div>
+        <div class="empty-state" id="emptyState" hidden>
+          <p><strong>没有找到匹配的资料</strong></p>
+          <p>换个关键词，或清除当前的筛选条件试试。</p>
+          <button class="btn btn-ghost" id="emptyReset" type="button">清除筛选</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">学习资料库</p>
+        <p class="footer-note">资料仅供个人学习交流，请勿用于商业用途；部分内容整理自课程讲义，版权归原作者所有。如有侵权，请联系删除。</p>
+      </div>
+      <div class="footer-meta">
+        <span>共 2 份资料 · 更新至 2026-12-15</span>
+        <a href="#top">回到顶部 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="preview-dialog" id="previewDialog" aria-labelledby="previewTitle">
+    <div class="preview-panel">
+      <div class="preview-head">
+        <div class="preview-title-wrap">
+          <h2 class="preview-title" id="previewTitle">资料预览</h2>
+          <p class="preview-meta" id="previewMeta"></p>
+        </div>
+        <div class="preview-actions">
+          <a class="btn btn-open preview-open" id="previewOpen" href="#" target="_blank" rel="noopener">新标签页打开 ↗</a>
+          <button class="preview-close" id="previewClose" type="button" aria-label="关闭预览">✕</button>
+        </div>
+      </div>
+      <div class="preview-body">
+        <iframe id="previewFrame" title="PDF 预览" src="about:blank"></iframe>
+      </div>
+      <p class="preview-tip">如果预览无法显示（部分手机浏览器不支持内嵌 PDF），请点「新标签页打开」。</p>
+    </div>
+  </dialog>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
