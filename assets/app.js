@@ -49,6 +49,7 @@
   }
 
   var cards = Array.prototype.slice.call(document.querySelectorAll(".doc-card"));
+  var groupBlocks = Array.prototype.slice.call(document.querySelectorAll(".group-block"));
   var filterButtons = Array.prototype.slice.call(document.querySelectorAll("[data-filter]"));
   var subjectLinks = Array.prototype.slice.call(document.querySelectorAll("[data-filter-link]"));
   var searchInput = document.getElementById("searchInput");
@@ -111,6 +112,14 @@
       var show = subjectMatch && queryMatch;
       card.hidden = !show;
       if (show) visible += 1;
+    });
+
+    groupBlocks.forEach(function (block) {
+      var anyVisible = false;
+      block.querySelectorAll(".doc-card").forEach(function (card) {
+        if (!card.hidden) anyVisible = true;
+      });
+      block.hidden = !anyVisible;
     });
 
     filterButtons.forEach(function (button) {
