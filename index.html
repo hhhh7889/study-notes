@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>学习资料库 | 讲义与笔记</title>
-  <meta name="description" content="个人学习资料库：5 份讲义与笔记，涵盖抽象代数、实变函数，支持搜索与在线预览。">
+  <meta name="description" content="个人学习资料库：7 份讲义与笔记，涵盖数学分析III、抽象代数、常微分方程、实变函数，支持搜索与在线预览。">
   <meta name="theme-color" content="#f4efe5" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#111315" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="学习资料库">
   <meta property="og:title" content="学习资料库 · 讲义与笔记">
-  <meta property="og:description" content="个人学习资料库：5 份讲义与笔记，涵盖抽象代数、实变函数，支持搜索与在线预览。">
+  <meta property="og:description" content="个人学习资料库：7 份讲义与笔记，涵盖数学分析III、抽象代数、常微分方程、实变函数，支持搜索与在线预览。">
   <meta property="og:image" content="assets/og-cover.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="assets/og-cover.jpg">
@@ -65,9 +65,9 @@
           <p class="search-hint">支持按标题、科目与关键词搜索</p>
 
           <ul class="hero-stats" aria-label="资料统计">
-            <li><strong>5</strong><span>份资料</span></li>
-            <li><strong>2</strong><span>个科目</span></li>
-            <li><strong>3.1 MB</strong><span>资料体积</span></li>
+            <li><strong>7</strong><span>份资料</span></li>
+            <li><strong>4</strong><span>个科目</span></li>
+            <li><strong>4.3 MB</strong><span>资料体积</span></li>
           </ul>
         </div>
 
@@ -93,9 +93,17 @@
             <p class="kicker">科目</p>
             <h2 class="section-title" id="subjects-title">按科目找资料</h2>
           </div>
-          <p class="section-note">2 个科目，点击任意科目即可筛选资料。</p>
+          <p class="section-note">4 个科目，点击任意科目即可筛选资料。</p>
         </div>
         <div class="subject-grid">
+        <a class="subject-card" data-subject="math-analysis"
+           data-filter-link="math-analysis"
+           href="?subject=math-analysis#collection">
+          <span class="subject-icon" aria-hidden="true">∫</span>
+          <span class="subject-name">数学分析III</span>
+          <span class="subject-desc">期末真题</span>
+          <span class="subject-count">1 份资料 <span class="subject-arrow" aria-hidden="true">→</span></span>
+        </a>
         <a class="subject-card" data-subject="abstract-algebra"
            data-filter-link="abstract-algebra"
            href="?subject=abstract-algebra#collection">
@@ -103,6 +111,14 @@
           <span class="subject-name">抽象代数</span>
           <span class="subject-desc">期末复习讲义与真题</span>
           <span class="subject-count">2 份资料 <span class="subject-arrow" aria-hidden="true">→</span></span>
+        </a>
+        <a class="subject-card" data-subject="ode"
+           data-filter-link="ode"
+           href="?subject=ode#collection">
+          <span class="subject-icon" aria-hidden="true">ODE</span>
+          <span class="subject-name">常微分方程</span>
+          <span class="subject-desc">期末真题</span>
+          <span class="subject-count">1 份资料 <span class="subject-arrow" aria-hidden="true">→</span></span>
         </a>
         <a class="subject-card" data-subject="real-analysis"
            data-filter-link="real-analysis"
@@ -123,18 +139,50 @@
             <p class="kicker">资料库</p>
             <h2 class="section-title" id="collection-title">全部资料</h2>
           </div>
-          <p class="result-count" id="resultCount" aria-live="polite">共 5 份资料</p>
+          <p class="result-count" id="resultCount" aria-live="polite">共 7 份资料</p>
         </div>
         <p class="collection-note">点击封面或「打开 PDF」在新标签页查看；「预览」可在当前页快速翻阅。</p>
         <div class="filter-row" role="group" aria-label="按科目筛选">
-            <button class="filter-chip is-active" type="button" data-filter="all" data-label="全部" aria-pressed="true">全部<span>5</span></button>
+            <button class="filter-chip is-active" type="button" data-filter="all" data-label="全部" aria-pressed="true">全部<span>7</span></button>
+            <button class="filter-chip" type="button" data-filter="math-analysis" data-label="数学分析III" aria-pressed="false">数学分析III<span>1</span></button>
             <button class="filter-chip" type="button" data-filter="abstract-algebra" data-label="抽象代数" aria-pressed="false">抽象代数<span>2</span></button>
+            <button class="filter-chip" type="button" data-filter="ode" data-label="常微分方程" aria-pressed="false">常微分方程<span>1</span></button>
             <button class="filter-chip" type="button" data-filter="real-analysis" data-label="实变函数" aria-pressed="false">实变函数<span>3</span></button>
         </div>
         <noscript>
           <p class="collection-note">搜索与筛选需要启用 JavaScript；下面的资料链接仍可直接打开。</p>
         </noscript>
         <div class="doc-groups" id="docGrid">
+        <section class="group-block" data-subject="math-analysis">
+          <div class="group-heading">
+            <h3 class="group-title">数学分析III</h3>
+            <span class="group-label">真题区</span>
+          </div>
+          <div class="doc-grid">
+          <article class="doc-card" data-subject="math-analysis" data-group="真题区" data-search="数学分析iii期末试卷（2014–2024） 真题区 数学分析（三）2014–2024 十年期末真题。 数学分析iii 数分3期末试卷.pdf pdf">
+            <a class="doc-cover" href="files/math-analysis-iii-exam.pdf" target="_blank" rel="noopener" aria-label="打开 PDF：数学分析III期末试卷（2014–2024）">
+              <img src="thumbs/math-analysis-iii-exam.jpg" alt="" decoding="async" width="560" height="792">
+              <span class="doc-format">PDF</span>
+            </a>
+            <div class="doc-body">
+              <div class="doc-eyebrow">
+                <span class="subject-badge">数学分析III</span>
+                <span class="doc-group">真题区</span>
+              </div>
+              <h3 class="doc-title"><a href="files/math-analysis-iii-exam.pdf" target="_blank" rel="noopener">数学分析III期末试卷（2014–2024）</a></h3>
+              <p class="doc-desc">数学分析（三）2014–2024 十年期末真题。</p>
+              <p class="doc-meta-line">46 页 · 1.1 MB · 2026-12</p>
+              <div class="doc-actions">
+                <button class="btn btn-ghost btn-preview js-preview" type="button" aria-haspopup="dialog"
+                        data-pdf="files/math-analysis-iii-exam.pdf"
+                        data-title="数学分析III期末试卷（2014–2024）"
+                        data-meta="46 页 · 1.1 MB · 2026-12-18">预览</button>
+                <a class="btn btn-open" href="files/math-analysis-iii-exam.pdf" target="_blank" rel="noopener">打开 PDF</a>
+              </div>
+            </div>
+          </article>
+          </div>
+        </section>
         <section class="group-block" data-subject="abstract-algebra">
           <div class="group-heading">
             <h3 class="group-title">抽象代数</h3>
@@ -190,6 +238,36 @@
                         data-title="抽象代数期末试卷"
                         data-meta="13 页 · 133 KB · 2026-12-15">预览</button>
                 <a class="btn btn-open" href="files/abstract-algebra-exam.pdf" target="_blank" rel="noopener">打开 PDF</a>
+              </div>
+            </div>
+          </article>
+          </div>
+        </section>
+        <section class="group-block" data-subject="ode">
+          <div class="group-heading">
+            <h3 class="group-title">常微分方程</h3>
+            <span class="group-label">真题区</span>
+          </div>
+          <div class="doc-grid">
+          <article class="doc-card" data-subject="ode" data-group="真题区" data-search="常微分方程历年期末试卷 真题区 含 2016–2017、2020–2021、2021–2022、2023–2024 四个学年的期末试卷。 常微分方程 常微分方程期末试卷.pdf pdf">
+            <a class="doc-cover" href="files/ode-final-exam.pdf" target="_blank" rel="noopener" aria-label="打开 PDF：常微分方程历年期末试卷">
+              <img src="thumbs/ode-final-exam.jpg" alt="" decoding="async" width="560" height="792">
+              <span class="doc-format">PDF</span>
+            </a>
+            <div class="doc-body">
+              <div class="doc-eyebrow">
+                <span class="subject-badge">常微分方程</span>
+                <span class="doc-group">真题区</span>
+              </div>
+              <h3 class="doc-title"><a href="files/ode-final-exam.pdf" target="_blank" rel="noopener">常微分方程历年期末试卷</a></h3>
+              <p class="doc-desc">含 2016–2017、2020–2021、2021–2022、2023–2024 四个学年的期末试卷。</p>
+              <p class="doc-meta-line">7 页 · 114 KB · 2026-12</p>
+              <div class="doc-actions">
+                <button class="btn btn-ghost btn-preview js-preview" type="button" aria-haspopup="dialog"
+                        data-pdf="files/ode-final-exam.pdf"
+                        data-title="常微分方程历年期末试卷"
+                        data-meta="7 页 · 114 KB · 2026-12-18">预览</button>
+                <a class="btn btn-open" href="files/ode-final-exam.pdf" target="_blank" rel="noopener">打开 PDF</a>
               </div>
             </div>
           </article>
@@ -279,8 +357,8 @@
         </section>
         </div>
         <div class="empty-state" id="emptyState" hidden>
-          <p><strong>没有找到匹配的资料</strong></p>
-          <p>换个关键词，或清除当前的筛选条件试试。</p>
+          <p><strong id="emptyTitle">没有找到匹配的资料</strong></p>
+          <p id="emptyHelp">换个关键词，或清除当前的筛选条件试试。</p>
           <button class="btn btn-ghost" id="emptyReset" type="button">清除筛选</button>
         </div>
       </div>
@@ -294,7 +372,7 @@
         <p class="footer-note">资料仅供个人学习交流，请勿用于商业用途；部分内容整理自课程讲义，版权归原作者所有。如有侵权，请联系删除。</p>
       </div>
       <div class="footer-meta">
-        <span>共 5 份资料 · 更新至 2026-12-15</span>
+        <span>共 7 份资料 · 更新至 2026-12-18</span>
         <a href="#top">回到顶部 ↑</a>
       </div>
     </div>

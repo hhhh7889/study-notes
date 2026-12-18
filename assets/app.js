@@ -56,6 +56,8 @@
   var searchClear = document.getElementById("searchClear");
   var resultCount = document.getElementById("resultCount");
   var emptyState = document.getElementById("emptyState");
+  var emptyTitle = document.getElementById("emptyTitle");
+  var emptyHelp = document.getElementById("emptyHelp");
   var emptyReset = document.getElementById("emptyReset");
   var collection = document.getElementById("collection");
   var docGrid = document.getElementById("docGrid");
@@ -141,6 +143,18 @@
 
     if (emptyState) {
       emptyState.hidden = visible !== 0;
+    }
+    if (emptyTitle && emptyHelp) {
+      var subjectEmpty =
+        tokens.length === 0 && state.subject !== "all" && visible === 0;
+      if (subjectEmpty) {
+        emptyTitle.textContent =
+          (subjectLabels[state.subject] || "这个科目") + "的资料还没上传";
+        emptyHelp.textContent = "真题上传后会显示在这里。";
+      } else {
+        emptyTitle.textContent = "没有找到匹配的资料";
+        emptyHelp.textContent = "换个关键词，或清除当前的筛选条件试试。";
+      }
     }
     if (searchClear) {
       searchClear.hidden = state.query.length === 0;

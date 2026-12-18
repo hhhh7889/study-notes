@@ -584,7 +584,7 @@ svg {
 
 .subject-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(232px, 280px));
+  grid-template-columns: repeat(auto-fit, minmax(232px, 270px));
   gap: 16px;
   justify-content: center;
 }
@@ -1151,6 +1151,12 @@ svg {
 }
 
 /* Responsive */
+@media (max-width: 1200px) {
+  .subject-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 1000px) {
   .hero-grid {
     grid-template-columns: minmax(0, 1fr);
