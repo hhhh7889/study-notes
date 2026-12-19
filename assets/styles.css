@@ -26,6 +26,7 @@
   --c-ml: #9a2ba0;
   --c-writing: #1f7a43;
   --c-vocab: #9a7214;
+  --c-history: #7a3e58;
   --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Songti SC", "STSong", "Noto Serif CJK SC", "SimSun", serif;
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
 }
@@ -57,12 +58,14 @@
   --c-writing: #7ddf9f;
   --c-vocab: #ecd06a;
   --c-ml: #e49bf0;
+  --c-history: #e2a1ba;
 }
 
 [data-subject="math-analysis"] { --subject: var(--c-math); }
 [data-subject="abstract-algebra"] { --subject: var(--c-algebra); }
 [data-subject="ode"] { --subject: var(--c-ode); }
 [data-subject="real-analysis"] { --subject: var(--c-real); }
+[data-subject="modern-history"] { --subject: var(--c-history); }
 [data-subject="error-book"] { --subject: var(--c-error); }
 [data-subject="machine-learning"] { --subject: var(--c-ml); }
 [data-subject="cet-writing"] { --subject: var(--c-writing); }
